@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Im Koen Larrison a freshmand Computer Engineering student at WSU. 
+This semester i will be working on a CYOA style game where you venture through a forrest, and a word scrable game where you try to make as many words as you can out of a scrambles word.
 <!--
 **Mrklarry/Mrklarry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
